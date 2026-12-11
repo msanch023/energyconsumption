@@ -4,9 +4,9 @@ import numpy as np
 from scipy.stats import zscore
 
 
-energy = pd.read_csv('/Users/marcosanchez/energyconsumption/owid-energy-data.csv')
+energy = pd.read_csv('owid-energy-data.csv')
 
-worldjson = gpd.read_file('/Users/marcosanchez/energyconsumption/geo.json')
+worldjson = gpd.read_file('geo.json')
 
 
 energy[energy['country'] == 'USSR'] = energy[(energy['country'] == 'USSR') & (energy['year'] >= 1980) & (energy['year'] <= 1984)]
